@@ -16,7 +16,7 @@ everything is written in **Python 3.12.3**
 - [Day 08](08/solution.py): ⭐⭐
 - [Day 09](09/solution.py): ⭐
 - [Day 10](10/solution.py): ⭐⭐
-- [Day 11](11/solution.py):
+- [Day 11](11/solution.py): ⭐⭐
 - [Day 12](12/solution.py):
 
 [License](LICENSE)
